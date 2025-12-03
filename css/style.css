@@ -1,0 +1,1015 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.scroll-box {
+    height: 100vh;
+    overflow-y: scroll;
+    scrollbar-width: thin;
+    scrollbar-color: #d1cece #ffffff;
+}
+
+.header-icons img {
+    width: 25px;
+    cursor: pointer;
+}
+
+.jjjj {
+    border-radius: 50%;
+}
+
+.dashboard {
+    width: 100%;
+    float: left;
+}
+
+.menu {
+    width: 20%;
+    float: left;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.menu-2 {
+    width: 100%;
+    float: left;
+    /* background: #2c3e50; */
+    border: 1px solid #e9ebed;
+}
+
+.logo img {
+    width: 170px;
+    margin-right: 40px;
+    margin-left: 14px;
+}
+
+.dashboard-box {
+    width: 80%;
+    position: absolute;
+    float: right;
+    top: 0;
+    right: 0;
+    cursor: context-menu;
+}
+
+.dashboard-box-2 {
+    width: 100%;
+    float: left;
+}
+
+.header {
+    width: 100%;
+    float: left;
+    display: flex;
+    padding: 8px 0px 8px 0px;
+    align-items: center;
+    border-bottom: 1px solid #e9ebed;
+    position: fixed;
+    background: white;
+}
+
+.header input {
+    width: 220px;
+    height: 40px;
+    padding-left: 10px;
+    border-radius: 7px;
+    border: 0;
+    margin-left: 15px;
+    background: #f5f5f5;
+}
+
+.logo {
+    display: flex;
+    border-bottom: 1px solid #e9ebed;
+    padding: 4px;
+}
+
+.logo i {
+    color: #938c8c;
+    font-size: 20px;
+    margin-top: 16px;
+    cursor: pointer;
+}
+
+.header-icons {
+    display: flex;
+    gap: 50px;
+    margin-left: auto;
+    margin-right: 23%;
+}
+
+.header-icons i {
+    cursor: pointer;
+    font-size: 20px;
+    color: #7a7777;
+}
+
+.header-icons i:hover {
+    color: #5918c2;
+    transition: 0.4s;
+}
+
+.menu-2 ul li {
+    list-style: none;
+    cursor: pointer;
+    padding: 10px 0px 10px 19px;
+}
+
+.menu-2 ul li:hover {
+    background-color: #f3f3f3;
+
+}
+
+.menu-2 ul {
+    padding: 0;
+}
+
+.ppppp {
+    margin: 0px !important;
+}
+
+.menu-2 ul li a {
+    text-decoration: none;
+    color: #242424;
+    display: flex;
+    align-items: center;
+    font-size: 17px;
+}
+
+.scroll-box ul li a i {
+    margin-right: 15px;
+}
+
+.dashboard-body {
+    width: 100%;
+    float: left;
+    background: #f5f5f5;
+    padding-top: 65px;
+}
+
+.dash-box {
+    width: 100%;
+    float: left;
+    padding: 10px;
+}
+
+.dash-box-2 {
+    width: 25%;
+    float: left;
+    padding: 5px;
+}
+
+.dash-box-3 {
+    width: 100%;
+    float: left;
+    background-color: #5918c2;
+    display: flex;
+    height: 180px;
+    border-radius: 7px;
+}
+
+.dash-box-icon i {
+    width: 70px;
+    height: 70px;
+    font-size: 20px;
+    background-color: #f0eeee;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border-radius: 60%;
+}
+
+.dash-box-text {
+    color: white;
+
+}
+
+.dash-box-icon {
+    width: 40%;
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dash-box-text {
+    width: 60%;
+    float: left;
+    align-items: center;
+    display: flex;
+}
+
+.dash-box-text h2 {
+    margin: 12px 0px 12px 0px;
+}
+
+.dash-box-text h5 {
+    margin: 0;
+}
+
+.dash-box-text p {
+    font-size: 12px;
+}
+
+.dash-box-text span {
+    width: 125px;
+    height: 3px;
+    border-radius: 15px 15px 15px 15px;
+    background: #ffffff7a;
+    display: flex;
+
+}
+
+.dash-box-text span::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+
+
+
+}
+
+.dash-yello {
+    background-color: #ffaa16;
+}
+
+.dash-img {
+    width: 100%;
+    float: left;
+    /* padding: 30px; */
+}
+
+.dash-img-2 {
+    width: 25%;
+    float: left;
+    padding: 5px;
+}
+
+.dash-img-3 {
+    width: 100%;
+    float: left;
+    background: white;
+    border-radius: 7px;
+    height: 530px;
+    box-shadow: 0px 0px 2px #c9c8c8;
+    overflow: hidden;
+}
+
+.dash-image img {
+    width: 100%;
+}
+
+.dash-img-text h4 a:hover {
+    color: #5918c2;
+    transition: 0.4s;
+}
+
+.dash-img-text h4 a {
+    text-decoration: none;
+    color: black;
+}
+
+.dash-img-text {
+    padding: 0px 15px 0px 15px;
+}
+
+.dash-img-month {
+    display: flex;
+    border-bottom: 1px solid #cfcfcf;
+    font-size: 14px;
+}
+
+.dash-img-month p {
+    color: #6e6e6e;
+}
+
+.aprill {
+    margin-left: auto;
+
+}
+
+.dashtext {
+    color: #2a2929 !important;
+}
+
+.aabb {
+    border-bottom: none;
+}
+
+.aabb i {
+    color: #5918c2;
+}
+
+.dash-img-3 button:hover {
+    background-color: #ffaa16;
+    color: black;
+    transition: 0.4s;
+}
+
+.aprill i {
+    cursor: pointer;
+}
+
+.dash-img-3 button {
+    margin: 10px 0px 20px 0px;
+    width: 100px;
+    height: 35px;
+    border-radius: 5px;
+    color: white;
+    background-color: #5918c2;
+    border: 0;
+    cursor: pointer;
+}
+
+.students-list {
+    width: 100%;
+    float: left;
+    padding: 30px;
+    background: #f5f5f5;
+}
+
+
+.all-students {
+    width: 100%;
+    float: left;
+    display: flex;
+    background: white;
+    padding: 0px 20px 0px 20px;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.all-students p {
+    margin-left: auto;
+}
+
+.all-students span {
+    color: #5918c2;
+}
+
+.std-buttons {
+    display: flex;
+    width: 100%;
+    float: left;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.std-buttons button:hover {
+    background-color: #ffaa16;
+    color: black;
+    transition: 0.4s;
+}
+
+.std-buttons button {
+    width: 90px;
+    height: 35px;
+    border-radius: 5px;
+    border: 0;
+    cursor: pointer;
+    background: #5918c2;
+    color: white;
+}
+
+.gird-view {
+    width: 100%;
+    float: left;
+    margin-top: 50px;
+}
+
+.gird-view-2 {
+    width: 33%;
+    float: left;
+}
+
+.gird-view-3 {
+    width: 100%;
+    float: left;
+    background: white;
+}
+
+.img-box img {
+    border-radius: 50%;
+    margin: 30px 0px 30px 0px;
+}
+
+.img-box {
+    display: flex;
+    justify-content: center;
+}
+
+.scroll-box ul li.active a i {
+    color: #5918c2;
+}
+
+.scroll-box ul li.active {
+    background-color: #f3f3f3;
+}
+
+.dash-student-body {
+    width: 100%;
+    float: left;
+    padding: 25px;
+    height: 100vh;
+}
+
+.dash-student-body table {
+    width: 100%;
+    height: 250px;
+    border-collapse: collapse;
+    margin-top: 60px;
+}
+
+.dash-student-body table th {
+    background: #9350ff;
+    color: white;
+}
+
+.dash-student-body table tr {
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.dash-student-body table {
+    background-color: white;
+}
+
+.dash-student-body table tr td i {
+    font-size: 18px;
+}
+
+.all-std {
+    width: 100%;
+    float: left;
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 9px;
+    padding: 0px 20px 0px 20px;
+}
+
+.right-std {
+    margin-left: auto;
+}
+
+.right-std span {
+    color: #5918c2;
+}
+
+.std-button button:hover {
+    transition: 0.4s;
+    color: black;
+    background: #ffaa16;
+}
+
+.std-button button {
+    width: 100px;
+    height: 35px;
+    border-radius: 5px;
+    color: white;
+    background-color: #5918c2;
+    border: 0;
+    cursor: pointer;
+}
+
+.event {
+    width: 100%;
+    float: left;
+    /* background: #f8f4ff; */
+    padding: 0px 15px 0px 15px;
+    height: 100%;
+}
+
+.event-2 {
+    width: 100%;
+    float: left;
+}
+
+.event-3 {
+    width: 33%;
+    padding: 5px;
+    float: left;
+}
+
+.event-4 {
+    width: 100%;
+    float: left;
+    background: white;
+    border-radius: 7px;
+    padding: 15px;
+    box-shadow: 0px 0px 2px #c9c8c8;
+    height: 260px;
+}
+
+.event-4 p {
+    color: #444343;
+    font-size: 13px;
+}
+
+.upcoming-event {
+    background-color: #ffebcc;
+    padding: 3px;
+    color: #e69500 !important;
+    width: 80px;
+    text-align: center;
+    border-radius: 37px;
+}
+
+.event-4 button:hover {
+    transition: 0.4s;
+    background: #ffa200;
+    color: black;
+}
+
+.event-4 button {
+    width: 90px;
+    height: 35px;
+    border-radius: 5px;
+    color: white;
+    background-color: #5918c2;
+    border: 0;
+    cursor: pointer;
+}
+
+.event h2 {
+    margin-left: 5px;
+}
+
+.upcoming-event-2 {
+    background-color: #d4edda;
+    padding: 3px;
+    color: #1e7e34 !important;
+    width: 80px;
+    text-align: center;
+    border-radius: 37px;
+}
+
+.upcoming-event-3 {
+    background: #f8d7da;
+    color: #842029 !important;
+    padding: 3px;
+    width: 80px;
+    text-align: center;
+    border-radius: 37px;
+}
+
+.Professor {
+    width: 100%;
+    float: left;
+    background: white;
+    padding: 15px;
+    background: #f5f5f5;
+}
+
+.total-professor {
+    width: 100%;
+    float: left;
+}
+
+.total-professor table {
+    width: 100%;
+    color: #000000 !important;
+    border-radius: 7px;
+    height: 300px;
+    background: white;
+}
+
+.total-professor table tr td i {
+    font-size: 25px;
+}
+
+.total-professor table tr th {
+    padding: 15px 0px 20px;
+    border-bottom: 2px solid #efefef;
+}
+
+.total-professor table tr td {
+    text-align: center;
+    padding: 15px 0px 10px 0px;
+}
+
+.total-professor table {
+    width: 100%;
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    height: 300px;
+    border-collapse: collapse;
+}
+
+.active-professor {
+    width: 100%;
+    float: left;
+}
+
+.active-professor table {
+    width: 100%;
+    color: black;
+    height: 300px;
+    margin-bottom: 100px;
+    border-collapse: collapse;
+    border-radius: 7px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    background: white;
+}
+
+.active-professor table tr:not(:first-child):hover {
+    background-color: #f7f7f7;
+    cursor: pointer;
+}
+
+.active-professor table tr:not(:first-child) {
+    transition: background-color 0.3s ease;
+}
+
+.active-professor table tr th {
+    border-bottom: 2px solid #efefef;
+    padding: 15px 0px 20px;
+}
+
+.active-professor table tr td i {
+    font-size: 25px;
+}
+
+.active-professor table tr td {
+    text-align: center;
+    padding: 15px 0px 10px 0px;
+}
+
+.total-professor table tr:not(:first-child):hover {
+    background-color: #f7f7f7;
+    cursor: pointer;
+}
+
+.total-professor table tr:not(:first-child) {
+    transition: background-color 0.3s ease;
+}
+
+.dashbox {
+    width: 100%;
+    float: left;
+    padding: 10px;
+}
+
+.dashbox-left {
+    width: 50%;
+    float: left;
+}
+
+.dashbox-left-2 {
+    width: 100%;
+    float: left;
+    padding: 8px;
+}
+
+.dashbox-left-2 img {
+    border-radius: 7px;
+    width: 100%;
+}
+
+.dashbox-left-2 button:hover {
+    transition: 0.4s;
+    background-color: #ffaa16;
+    color: black;
+}
+
+.dashbox-left-2 button {
+    width: 90px;
+    height: 35px;
+    border-radius: 5px;
+    color: white;
+    background-color: #5918c2;
+    border: 0;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.fav-icon {
+    display: none;
+    width: 40px !important;
+    object-fit: contain;
+}
+
+.student-table {
+    width: 100%;
+    float: left;
+}
+
+.header-favicon {
+    display: none;
+}
+
+.favv {
+    display: none !important;
+}
+
+.active-aa {
+    color: #ffa200;
+    margin-top: 40px;
+}
+
+@media screen and (max-width: 767px) {
+
+    .ppppp {
+        display: none;
+    }
+
+    .menu {
+        width: 10%;
+    }
+
+    .dashboard-box {
+        width: 90%;
+    }
+
+    .dash-box-2 {
+        width: 50%;
+    }
+
+    .dashbox-left {
+        width: 100%;
+    }
+
+    .header-icons {
+        margin-right: 110px;
+        gap: 35px;
+    }
+
+    .scroll-box ul li.active {
+        border-radius: 7px;
+    }
+
+    .menu-2 ul li:hover {
+        background-color: #f3f3f3;
+        border-radius: 7px;
+    }
+
+    .logoimg {
+        display: none;
+    }
+
+    .fav-icon {
+        display: block;
+    }
+
+    .logo {
+        height: 56px;
+    }
+
+    .logo i {
+        display: none;
+    }
+
+    .event-3 {
+        width: 50%;
+    }
+
+    .event {
+        height: 100%;
+    }
+
+    .dash-img-3 {
+        height: 520px;
+    }
+
+    .dash-img-2 {
+        width: 50%;
+        height: 550px !;
+    }
+
+    .dash-student-body {
+        height: 100%;
+    }
+
+
+    .student-table {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .student-table table {
+        width: 800px;
+        border-collapse: collapse;
+    }
+
+    .student-table table th,
+    .student-table table td {
+        white-space: nowrap;
+        padding: 8px;
+    }
+
+    @media screen and (max-width: 576px) {
+
+        .header input {
+            display: none;
+        }
+
+        .dash-box-2 {
+            width: 50%;
+        }
+
+        .header-favicon {
+            display: block;
+            margin-left: 15px;
+        }
+
+        .favv {
+            display: block !important;
+        }
+
+        .dashboard-box {
+            width: 100%;
+        }
+
+        .header-icons {
+            align-items: center;
+            gap: 41px;
+        }
+
+        .header-icons img {
+            width: 30px;
+        }
+
+        .scroll-mobilemenu .show {
+            width: 100%;
+        }
+
+        .scroll-mobilemenu .show {
+            width: 100%;
+            z-index: 999;
+            position: relative;
+            background: green;
+        }
+
+        .ppppp {
+            display: block;
+        }
+
+        .logo {
+            border: none;
+        }
+
+        .logo i {
+            display: block;
+            position: absolute;
+            right: 20px;
+            font-size: 20px;
+            top: 0;
+        }
+
+        .logoimg {
+            display: block;
+        }
+
+        .fav-icon {
+            display: none;
+        }
+
+        .all-std {
+            margin-bottom: 0;
+        }
+
+        .dash-box-icon i {
+            width: 50px;
+            height: 50px;
+            font-size: 15px;
+        }
+
+        .dash-box-3 {
+            display: grid;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .dash-box-icon {
+            width: 100%;
+        }
+
+        .dash-box-text {
+            width: 100%;
+        }
+
+        .dash-box-text h2 {
+            margin: 6px 0px 6px 0px;
+            font-size: 19px;
+        }
+
+        .total-professor table {
+            width: 800px;
+            border-collapse: collapse;
+        }
+
+        .professorstable {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .active-professor table {
+            width: 800px;
+        }
+
+        .professorstable22 {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .dash-img-3 {
+            margin-bottom: 15px;
+        }
+
+        .dash-img-2 {
+            width: 100%;
+        }
+
+        .all-std h3 {
+            margin: 0;
+        }
+
+        .menu {
+            width: 0;
+            z-index: 999;
+            position: relative;
+            background: white;
+            overflow: hidden;
+            top: 0;
+            left: 0;
+            transition: 0.6s;
+        }
+
+        .menu.show {
+            width: 100% !important;
+        }
+
+        .dash-img-3 {
+            padding-bottom: 630px;
+        }
+
+    }
+
+    .all-std {
+        margin: 0;
+    }
+}
+
+
+@media screen and (max-width: 992px) {
+
+    .dash-box-2 {
+        width: 50%;
+    }
+
+    .dashbox-left {
+        width: 100%;
+    }
+
+    .student-table {
+        overflow-x: auto;
+    }
+
+    .student-table table {
+        white-space: nowrap;
+        padding: 8px;
+    }
+
+    .student-table table th,
+    .student-table table td {
+        white-space: nowrap;
+        padding: 8px;
+    }
+
+    .event-3 {
+        width: 50%;
+    }
+
+    .event-4 {
+        height: 260px;
+    }
+
+    .dash-img-2 {
+        width: 50%;
+        height: 610px;
+    }
+
+    .dash-img-3 {
+        height: 600px;
+    }
+
+    .logo img {
+        width: 140px;
+        margin-bottom: 9px;
+    }
+
+
+
+
+}
